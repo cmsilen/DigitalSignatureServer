@@ -1,0 +1,3 @@
+server pass:    foc2025     files
+alice pass:     alice2025
+bob pass:       bob2025

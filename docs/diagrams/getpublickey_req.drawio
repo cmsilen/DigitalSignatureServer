@@ -1,0 +1,25 @@
+<mxfile host="65bd71144e">
+    <diagram id="U4vBGnVCIttYPUNykE7c" name="Page-1">
+        <mxGraphModel dx="774" dy="606" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="TYPE&lt;div&gt;(1 byte)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="80" y="240" width="50" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="LENGTH&lt;div&gt;(2 bytes)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="130" y="240" width="100" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="TARGET_USER&lt;br&gt;&lt;div&gt;(LENGTH bytes)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="230" y="240" width="330" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;flipH=1;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;rotation=-90;" parent="1" vertex="1">
+                    <mxGeometry x="375" y="55" width="40" height="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="PAYLOAD" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" parent="1" vertex="1">
+                    <mxGeometry x="365" y="180" width="60" height="30" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
